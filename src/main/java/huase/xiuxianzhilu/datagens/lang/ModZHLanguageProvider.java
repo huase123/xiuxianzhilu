@@ -105,6 +105,7 @@ public class ModZHLanguageProvider extends LanguageProvider {
         this.add(Iteminit.jingjie2.get()  ,"§e金丹");
         this.add(Iteminit.jingjie3.get()  ,"§d元婴");
         this.add(Iteminit.jingjie4.get()  ,"§c化神");
+        this.add(Iteminit.jingjie5.get()  ,"§5返虚");
 
         this.add(BlockInit.lianqiding0.get()  ,"§a初阳鼎");
         this.add(BlockInit.lianqiding1.get()  ,"§b玄阴鼎");
