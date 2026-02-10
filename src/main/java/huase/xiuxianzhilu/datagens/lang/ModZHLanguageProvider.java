@@ -22,6 +22,9 @@ public class ModZHLanguageProvider extends LanguageProvider {
 
     @Override
     protected void addTranslations() {
+
+        add("player join world","§e[山海仙途] §f道友 §6%s §f此番入世，愿你早证大道，位列仙班！");
+
         this.add("境界",                 "境界:%s");
         this.add("层数",                 "层数:%s");
         this.add("修炼速度",                 "修炼速度:%s");
