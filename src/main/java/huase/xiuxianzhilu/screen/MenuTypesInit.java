@@ -1,6 +1,7 @@
 package huase.xiuxianzhilu.screen;
 
 import huase.xiuxianzhilu.ModMain;
+import huase.xiuxianzhilu.screen.guide.GuideBookMenu;
 import huase.xiuxianzhilu.screen.liandanlu.LiandanluMenu;
 import huase.xiuxianzhilu.screen.lianqiding.LianqidingMenu;
 import huase.xiuxianzhilu.screen.linggen.LinggenMenu;
@@ -36,6 +37,8 @@ public class MenuTypesInit {
     public static final RegistryObject<MenuType<PutuanMenu>> putuanmenu =
             registerMenuType("putuanmenu", PutuanMenu::new);
 
+    public static final RegistryObject<MenuType<GuideBookMenu>> guidebookmenu =
+            registerMenuType("guidebookmenu", GuideBookMenu::new);
 
     private static <T extends AbstractContainerMenu>RegistryObject<MenuType<T>> registerMenuType(String name, IContainerFactory<T> factory) {
         return MENUS.register(name, () -> IForgeMenuType.create(factory));

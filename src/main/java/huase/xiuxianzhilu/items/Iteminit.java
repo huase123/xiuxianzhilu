@@ -176,6 +176,8 @@ public class Iteminit {
     public static final RegistryObject<Item> danyao38 = registerDanyao("danyao38", () ->new DanyaoSampleItem());
     public static final RegistryObject<Item> danyao39 = registerDanyao("danyao39", () ->new DanyaoSampleItem());
 
+    public static final RegistryObject<Item> GUIDE_BOOK = ITEMS.register("guide_book",()->new GuideBookItem(new Item.Properties()));
+
     private static  <T extends Item> RegistryObject<Item> registerDanyao(String string, Supplier<T> item) {
         RegistryObject<Item> register = ITEMS.register(string, item);
         danyaolist.add(register);

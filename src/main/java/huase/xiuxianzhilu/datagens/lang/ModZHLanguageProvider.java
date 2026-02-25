@@ -91,8 +91,8 @@ public class ModZHLanguageProvider extends LanguageProvider {
         this.add(BlockInit.lingdirblock.get()  ,"§a灵土");
 
 
-
-
+        add(Iteminit.GUIDE_BOOK.get(),"山海仙途2-修仙之路 · 引导书");
+        add("guide.chapter1.content","§e§l《欢迎游玩山海仙途2-修仙之路》\n§r§c本次引导教程版本号为’1.2‘。\n§c§l请仔细阅读本引导书\n§r§c以下是基础引导教程");
 
         this.addjingjie(LingxiujingjieGen.lianqi    ,"§a练气");
         this.addjingjie(LingxiujingjieGen.zhuji     ,"§b筑基");

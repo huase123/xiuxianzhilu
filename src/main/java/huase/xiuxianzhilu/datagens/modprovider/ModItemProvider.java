@@ -37,6 +37,8 @@ public class ModItemProvider extends ItemModelProvider {
         simpleItem(Iteminit.zhenqi);
         simpleItem(Iteminit.tpfu);
 
+        simpleItem(Iteminit.GUIDE_BOOK);
+
         this.toolItem(Iteminit.linggao0);
         this.toolItem(Iteminit.linggao1);
         this.toolItem(Iteminit.linggao2);

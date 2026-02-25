@@ -1,6 +1,7 @@
 package huase.xiuxianzhilu.screen;
 
 import huase.xiuxianzhilu.ModMain;
+import huase.xiuxianzhilu.screen.guide.GuidBookScreen;
 import huase.xiuxianzhilu.screen.liandanlu.LiandanluScreen;
 import huase.xiuxianzhilu.screen.lianqiding.LianqidingScreen;
 import huase.xiuxianzhilu.screen.linggen.LinggenScreen;
@@ -25,5 +26,6 @@ public class ScreenInit {
         MenuScreens.register(MenuTypesInit.lianqidingmenu.get(), LianqidingScreen::new);
         MenuScreens.register(MenuTypesInit.liandanlumenu.get(), LiandanluScreen::new);
         MenuScreens.register(MenuTypesInit.putuanmenu.get(), PutuanScreen::new);
+        MenuScreens.register(MenuTypesInit.guidebookmenu.get(), GuidBookScreen::new);
     }
 }

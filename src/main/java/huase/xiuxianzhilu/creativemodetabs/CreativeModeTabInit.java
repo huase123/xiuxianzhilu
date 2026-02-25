@@ -30,6 +30,7 @@ public class CreativeModeTabInit {
                 BlockInit.ITEMS.getEntries().stream().forEach(e->output.accept(e.get()));
                 Iteminit.ITEMS.getEntries().stream().forEach(e->output.accept(e.get()));
                 EntityInit.SPAWN_EGGS.getEntries().stream().forEach(e->output.accept(e.get()));
+                output.accept(Iteminit.GUIDE_BOOK.get());
             }).build());
 
     // Add the example block item to the building blocks tab
