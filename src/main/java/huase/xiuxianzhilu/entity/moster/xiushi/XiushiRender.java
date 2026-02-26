@@ -1,7 +1,6 @@
 package huase.xiuxianzhilu.entity.moster.xiushi;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import huase.xiuxianzhilu.entity.moster.xueyichanglang.XueyichanglangModel;
 import net.minecraft.client.model.EntityModel;
 import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;

@@ -3,8 +3,10 @@ package huase.xiuxianzhilu.items;
 import huase.xiuxianzhilu.advance.AdvenceInit;
 import huase.xiuxianzhilu.items.danyao.UseStats;
 import huase.xiuxianzhilu.worlds.levelstem.LevelStemGen;
+import net.minecraft.client.Minecraft;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResultHolder;
@@ -59,6 +61,7 @@ public class ExampleItem extends Item {
 //            });
         }else {
 //            Minecraft.getInstance().gameRenderer.cycleEffect();
+            Minecraft.getInstance().gameRenderer.loadEffect(new ResourceLocation("shaders/post/phosphor.json"));
         }
 
 

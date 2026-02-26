@@ -15,12 +15,14 @@ import huase.xiuxianzhilu.capabilitys.capability.gongfa.GongfaGen;
 import huase.xiuxianzhilu.capabilitys.capability.gongfa.GongfaTypesInit;
 import huase.xiuxianzhilu.capabilitys.capability.jingjie.LingxiujingjieGen;
 import huase.xiuxianzhilu.capabilitys.capability.jingjie.LingxiujingjieTypesInIt;
+import huase.xiuxianzhilu.client.shaders.PostEffectRegistry;
 import huase.xiuxianzhilu.configs.Config;
 import huase.xiuxianzhilu.creativemodetabs.CreativeModeTabInit;
 import huase.xiuxianzhilu.entity.EntityInit;
 import huase.xiuxianzhilu.items.Iteminit;
 import huase.xiuxianzhilu.items.danyao.UseStats;
 import huase.xiuxianzhilu.network.NetworkHandler;
+import huase.xiuxianzhilu.particles.ParticleTypeInit;
 import huase.xiuxianzhilu.recipe.MultiBlockRecipesInit;
 import huase.xiuxianzhilu.recipe.RecipesInit;
 import huase.xiuxianzhilu.registrie.NewRegistries;
@@ -90,6 +92,8 @@ public class ModMain {
         EntityInit.ENTITY_TYPES.register(modEventBus);
         BlockEntitiesinit.BLOCK_ENTITIES.register(modEventBus);
 
+//粒子注册
+        ParticleTypeInit.PARTICLE_TYPES.register(modEventBus);
         TreeDecoratorTypeInit.TYPE_DEFERRED_REGISTER.register(modEventBus);
         FeatureInit.FEATURE_DEFERRED_REGISTER.register(modEventBus);
 
@@ -189,8 +193,6 @@ public class ModMain {
         }
     }
 
-
-    // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
     @Mod.EventBusSubscriber(modid = MODID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
     public static class ClientModEvents {
 
@@ -200,6 +202,8 @@ public class ModMain {
             // Some client setup code
             LOGGER.info("HELLO FROM CLIENT SETUP");
             LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+
+            PostEffectRegistry.registerEffects();
         }
     }
 

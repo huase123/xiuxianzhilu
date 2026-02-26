@@ -4,8 +4,10 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import com.mojang.blaze3d.vertex.*;
 import com.mojang.math.Axis;
 import huase.xiuxianzhilu.ModMain;
+import huase.xiuxianzhilu.client.rendertypes.SHRenderTypes;
 import net.minecraft.client.renderer.GameRenderer;
 import net.minecraft.client.renderer.MultiBufferSource;
+import net.minecraft.client.renderer.RenderStateShard;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.ResourceLocation;
@@ -19,6 +21,7 @@ import org.joml.Matrix4f;
 public class RenderApi {
     public static final ResourceLocation CRYSTAL_BEAM_LOCATION = ModMain.parse("textures/entity/beacon_beam.png");
     private static final RenderType BEAM = RenderType.beaconBeam(CRYSTAL_BEAM_LOCATION,true);
+    protected static final RenderStateShard.CullStateShard NO_CULL = new RenderStateShard.CullStateShard(false);
     public static void renderCrystalBeams(float size,float sizegoal, int alpha, float pX, float pY, float pZ, float pPartialTick, int pTickCount, PoseStack pPoseStack, MultiBufferSource pBuffer, int pPackedLight) {
         float f = Mth.sqrt(pX * pX + pZ * pZ);
         float f1 = Mth.sqrt(pX * pX + pY * pY + pZ * pZ);
@@ -26,7 +29,13 @@ public class RenderApi {
 //        pPoseStack.translate(0.0F, 2.0F, 0.0F);
         pPoseStack.mulPose(Axis.YP.rotation((float)(-Math.atan2((double)pZ, (double)pX)) - ((float)Math.PI / 2F)));
         pPoseStack.mulPose(Axis.XP.rotation((float)(-Math.atan2((double)f, (double)pY)) - ((float)Math.PI / 2F)));
-        VertexConsumer vertexconsumer = pBuffer.getBuffer(BEAM);
+//        VertexConsumer vertexconsumer = pBuffer.getBuffer(BEAM);
+
+
+        VertexConsumer vertexconsumer = pBuffer.getBuffer(SHRenderTypes.fireballshader.apply(CRYSTAL_BEAM_LOCATION, NO_CULL));
+
+
+
         float f2 = Mth.frac(-((float)pTickCount + pPartialTick) * 0.01F);
         float f3 = f2+1;
         int i = 8;
